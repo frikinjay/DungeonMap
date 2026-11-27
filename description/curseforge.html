@@ -1,0 +1,70 @@
+<div style="text-align:center;"><img src="https://raw.githubusercontent.com/frikinjay/DungeonMap/main/description/open-map.webp" alt="Standing on a sandy riverbank, M opens the world map: forest, plains, lakes and snowy grove painted on parchment. Scrolling zooms in on the player marker and the faces of nearby animals and monsters, a drag pans the map, Space recentres it and Escape closes it." width="836" style="border-radius:3px;"></div>
+<p>Dungeon Map is a full-screen world map. By default it paints the world on parchment, with inked water, contour lines and biome names written across the land. It works on the client alone; installed on the server as well, it shares player positions, sets teleport rules and can hand out a style sheet.</p>
+<p>It needs <a href="https://github.com/frikinjay/dungeonconfig">Dungeon Config</a>, which provides the settings screen.</p>
+<p style="text-align:center;"><a href="https://github.com/frikinjay/DungeonMap/blob/main/DOCUMENTATION.md" style="color:#E2A94F; font-weight:700; text-decoration:none;">Documentation</a> &nbsp;·&nbsp; <a href="https://github.com/frikinjay/DungeonMinimap" style="color:#E2A94F; font-weight:700; text-decoration:none;">Dungeon&nbsp;Minimap</a> &nbsp;·&nbsp; <a href="https://github.com/frikinjay/DungeonParty" style="color:#E2A94F; font-weight:700; text-decoration:none;">Dungeon&nbsp;Party</a> &nbsp;·&nbsp; <a href="https://github.com/frikinjay/DungeonClaims" style="color:#E2A94F; font-weight:700; text-decoration:none;">Dungeon&nbsp;Claims</a></p>
+<h2 style="color:#EFE6D2; font-size:24px; font-weight:700; line-height:1.25; border-color:#E2A94F;">Two looks</h2>
+<p>The Dungeons style is the default. The Color style draws blocks in their real colours, like most map mods. Switch between them in the settings or with <code style="color:#EFE6D2; background-color:#2E2820; border-radius:3px;">/dmap style</code>.</p>
+<div style="display:flex; flex-wrap:wrap; gap:16px;"><div style="flex:0 1 410px; min-width:260px;"><img src="https://raw.githubusercontent.com/frikinjay/DungeonMap/main/description/style-dungeons.png" alt="The map in its default Dungeons style: parchment colours, inked water and lettered biome names." width="410" style="border-radius:3px;"></div><div style="flex:0 1 410px; min-width:260px;"><img src="https://raw.githubusercontent.com/frikinjay/DungeonMap/main/description/style-color.png" alt="The same view in the Color style, using the blocks' real colours." width="410" style="border-radius:3px;"></div></div>
+<p>Block colours come from each block's own model and biome tint, so modded blocks, modded fluids and resource packs come out right. The map reads loaded chunks a little each tick and paints regions off the main thread, so dragging and zooming stay smooth. Caves get their own layer when you're underground, and in the Nether.</p>
+<h2 style="color:#EFE6D2; font-size:24px; font-weight:700; line-height:1.25; border-color:#E2A94F;">Waypoints</h2>
+<p>Right-click the map to add a waypoint, teleport, share the spot in chat, copy its coordinates or claim the chunk. Waypoints have a name, symbol, colour, group and dimension, and can be temporary, clearing once you arrive.</p>
+<div style="text-align:center;"><img src="https://raw.githubusercontent.com/frikinjay/DungeonMap/main/description/waypoint.webp" alt="Right-clicking the map opens a menu; Add Waypoint opens the editor with the spot's coordinates filled in. The waypoint is named Fishing Spot, given a green colour and saved, then found in the waypoint list, removed with Delete, and the map recentred." width="836" style="border-radius:3px;"></div>
+<p>In the world, waypoints show as icons with their distance, and with their name while you look towards them. Death points are added for you. Nether waypoints can show in the Overworld at eight times the distance, and the other way round. A waypoint shared in chat is a link other players can click; players without the mod still see the coordinates.</p>
+<div style="text-align:center;"><img src="https://raw.githubusercontent.com/frikinjay/DungeonMap/main/description/beams.png" alt="Two waypoints seen in the world from a hill by a lake. Shipwreck, which the view points at, shows its name and distance; Camp shows its distance." width="836" style="border-radius:3px;"></div>
+<h2 style="color:#EFE6D2; font-size:24px; font-weight:700; line-height:1.25; border-color:#E2A94F;">Mobs, light levels and slime chunks</h2>
+<p>Nearby mobs show as their faces, modded and GeckoLib mobs included. Mobs below you are drawn darker and mobs above you fainter. <code style="color:#EFE6D2; background-color:#2E2820; border-radius:3px;">F7</code> marks where monsters can spawn around you: red at any time, yellow only at night. <code style="color:#EFE6D2; background-color:#2E2820; border-radius:3px;">/dmap slime</code> tints slime chunks green. On a server, Dungeon Map says which chunks are slime chunks if its <code style="color:#EFE6D2; background-color:#2E2820; border-radius:3px;">shareSlimeChunks</code> rule allows it; the seed is never sent.</p>
+<div style="text-align:center;"><img src="https://raw.githubusercontent.com/frikinjay/DungeonMap/main/description/overlays.png" alt="Light levels on the map around the player: yellow where monsters can spawn at night; slime chunks are tinted green." width="836" style="border-radius:3px;"></div>
+<h2 style="color:#EFE6D2; font-size:24px; font-weight:700; line-height:1.25; border-color:#E2A94F;">One screen for the suite</h2>
+<p>The map has a menu bar along the top. With Dungeon Party and Dungeon Claims installed, <code style="color:#EFE6D2; background-color:#2E2820; border-radius:3px;">Q</code> and <code style="color:#EFE6D2; background-color:#2E2820; border-radius:3px;">E</code> move between the Map, Party and Claims pages. <code style="color:#EFE6D2; background-color:#2E2820; border-radius:3px;">Z</code> and <code style="color:#EFE6D2; background-color:#2E2820; border-radius:3px;">X</code> switch dimensions.</p>
+<div style="text-align:center;"><img src="https://raw.githubusercontent.com/frikinjay/DungeonMap/main/description/pages.gif" alt="X switches the map to the Nether and Z back to the Overworld. E moves along the top menu bar to the Party page and the Claims page, and Q comes back to the map." width="836" style="border-radius:3px;"></div>
+<h2 style="color:#EFE6D2; font-size:24px; font-weight:700; line-height:1.25; border-color:#E2A94F;">Coming from another map mod</h2>
+<p><code style="color:#EFE6D2; background-color:#2E2820; border-radius:3px;">/dmap import ftbchunks</code> reads FTB Chunks' waypoints and <code style="color:#EFE6D2; background-color:#2E2820; border-radius:3px;">/dmap import xaero</code> reads Xaero's Minimap waypoints. Waypoints you already have are skipped, death points are left out, and the rest land in a group named after the mod they came from. The other mod's files aren't changed.</p>
+<h2 style="color:#EFE6D2; font-size:24px; font-weight:700; line-height:1.25; border-color:#E2A94F;">Feature list</h2>
+<table style="width:100%; border:1px solid #3A3328;">
+<thead>
+<tr>
+<th style="color:#EFE6D2; background-color:#2A251E; text-align:left;">Part</th>
+<th style="color:#EFE6D2; background-color:#2A251E; text-align:left;">Details</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Map</td>
+<td>Dungeons or Color style, height shading, contour lines, water depth, biome labels, optional grid, cave layers</td>
+</tr>
+<tr>
+<td>Waypoints</td>
+<td>Names, symbols, colours, groups, temporary waypoints, death points, icons in the world, chat links</td>
+</tr>
+<tr>
+<td>Radar</td>
+<td>Mob faces shaded by height, other players, optional names, names on hover</td>
+</tr>
+<tr>
+<td>Overlays</td>
+<td>Light levels and slime chunks, on the map and on Dungeon Minimap</td>
+</tr>
+<tr>
+<td>Teleporting</td>
+<td>To waypoints or any spot, checked against the server's rules, with a search for a safe place to stand</td>
+</tr>
+<tr>
+<td>Servers</td>
+<td>Shared positions for allies or everyone, teleport rules, a shared style sheet, permission nodes</td>
+</tr>
+<tr>
+<td>Styling</td>
+<td>Every colour, size, font and shape in <code style="color:#EFE6D2; background-color:#2E2820; border-radius:3px;">config/dungeonmap/style.css</code>, reloaded while the game runs</td>
+</tr>
+<tr>
+<td>Other mods</td>
+<td>Dungeon Minimap, Dungeon Party, Dungeon Claims, Open Parties and Claims, Trailmark</td>
+</tr>
+</tbody>
+</table>
+<h2 style="color:#EFE6D2; font-size:24px; font-weight:700; line-height:1.25; border-color:#E2A94F;">Getting started</h2>
+<ol>
+<li>Install Dungeon Map and Dungeon Config. Add both to the server too if you want shared positions and server rules.</li>
+<li>Press <code style="color:#EFE6D2; background-color:#2E2820; border-radius:3px;">M</code> to open the map (or <code style="color:#EFE6D2; background-color:#2E2820; border-radius:3px;">N</code> when the game or another mod already uses M; the Controls screen shows which).</li>
+<li>The <a href="https://github.com/frikinjay/DungeonMap/blob/main/DOCUMENTATION.md">documentation</a> lists every key, command, setting and permission.</li>
+</ol>
